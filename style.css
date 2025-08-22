@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(270deg, #001f4d, #000, #000, #001f4d);
+  background-size: 800% 800%;
+  color: white;
+  animation: gradientMove 15s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+header {
+  background: linear-gradient(90deg, #0071e3, #00d4ff);
+  background-size: 400% 400%;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+  animation: headerGradient 10s ease infinite;
+}
+
+@keyframes headerGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+header p {
+  margin-top: 5px;
+  font-size: 1.1rem;
+}
+
+.carousel-container {
+  overflow: hidden;
+  padding: 40px 0;
+}
+
+.carousel {
+  display: flex;
+  gap: 30px;
+  animation: scroll 20s linear infinite;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.card {
+  background: #111;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  width: 300px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.7);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  transition: transform 0.3s;
+}
+
+.card img:hover {
+  transform: scale(1.05);
+}
+
+.card h2 {
+  font-size: 1.3rem;
+  margin: 10px 0 5px;
+}
+
+.card .price {
+  color: #00d4ff;
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+footer {
+  background: #111;
+  color: white;
+  padding: 15px;
+  margin-top: 20px;
+  text-align: center;
+}
